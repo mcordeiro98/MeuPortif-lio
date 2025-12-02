@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Vendas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>📊 Dashboard de Vendas</h1>
+
+  <!-- Cards com métricas principais -->
+  <div class="cards">
+    <div class="card">
+      <h3>Faturamento Total</h3>
+      <p id="faturamento-total">R$ 0</p>
+    </div>
+
+    <div class="card">
+      <h3>Produto Mais Vendido</h3>
+      <p id="produto-top">---</p>
+    </div>
+
+    <div class="card">
+      <h3>Região com Maior Venda</h3>
+      <p id="regiao-top">---</p>
+    </div>
+  </div>
+
+  <!-- Gráficos -->
+  <div class="graficos">
+    <div class="grafico-box">
+      <h3>Faturamento Mensal</h3>
+      <canvas id="graficoFaturamento"></canvas>
+    </div>
+
+    <div class="grafico-box">
+      <h3>Produtos Mais Vendidos</h3>
+      <canvas id="graficoProdutos"></canvas>
+    </div>
+
+    <div class="grafico-box">
+      <h3>Vendas por Região</h3>
+      <canvas id="graficoRegioes"></canvas>
+    </div>
+
+    <div class="grafico-box">
+      <h3>Vendas por Dia</h3>
+      <canvas id="graficoDias"></canvas>
+    </div>
+  </div>
+
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
